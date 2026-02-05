@@ -6,8 +6,41 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		0C7083CD2F320C38002D17B4 /* data.plist in Resources */ = {isa = PBXBuildFile; fileRef = 0C7083B12F320C38002D17B4 /* data.plist */; };
+		0C7083CE2F320C38002D17B4 /* SimplePing.m in Sources */ = {isa = PBXBuildFile; fileRef = 0C7083BB2F320C38002D17B4 /* SimplePing.m */; };
+		0C7083CF2F320C38002D17B4 /* MACOperation.m in Sources */ = {isa = PBXBuildFile; fileRef = 0C7083C12F320C38002D17B4 /* MACOperation.m */; };
+		0C7083D02F320C38002D17B4 /* MMDevice.m in Sources */ = {isa = PBXBuildFile; fileRef = 0C7083CA2F320C38002D17B4 /* MMDevice.m */; };
+		0C7083D12F320C38002D17B4 /* NetworkCalculator.m in Sources */ = {isa = PBXBuildFile; fileRef = 0C7083C52F320C38002D17B4 /* NetworkCalculator.m */; };
+		0C7083D22F320C38002D17B4 /* PingOperation.m in Sources */ = {isa = PBXBuildFile; fileRef = 0C7083C72F320C38002D17B4 /* PingOperation.m */; };
+		0C7083D32F320C38002D17B4 /* LANProperties.m in Sources */ = {isa = PBXBuildFile; fileRef = 0C7083BF2F320C38002D17B4 /* LANProperties.m */; };
+		0C7083D42F320C38002D17B4 /* MacFinder.m in Sources */ = {isa = PBXBuildFile; fileRef = 0C7083B82F320C38002D17B4 /* MacFinder.m */; };
+		0C7083D52F320C38002D17B4 /* MMLANScanner.m in Sources */ = {isa = PBXBuildFile; fileRef = 0C7083C32F320C38002D17B4 /* MMLANScanner.m */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		0C34EA732F31E17900F45582 /* BT&Lan Scanner.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "BT&Lan Scanner.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		0C7083B12F320C38002D17B4 /* data.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = data.plist; sourceTree = "<group>"; };
+		0C7083B32F320C38002D17B4 /* if_arp.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = if_arp.h; sourceTree = "<group>"; };
+		0C7083B42F320C38002D17B4 /* if_ether.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = if_ether.h; sourceTree = "<group>"; };
+		0C7083B52F320C38002D17B4 /* route.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = route.h; sourceTree = "<group>"; };
+		0C7083B72F320C38002D17B4 /* MacFinder.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = MacFinder.h; sourceTree = "<group>"; };
+		0C7083B82F320C38002D17B4 /* MacFinder.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = MacFinder.m; sourceTree = "<group>"; };
+		0C7083BA2F320C38002D17B4 /* SimplePing.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SimplePing.h; sourceTree = "<group>"; };
+		0C7083BB2F320C38002D17B4 /* SimplePing.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = SimplePing.m; sourceTree = "<group>"; };
+		0C7083BE2F320C38002D17B4 /* LANProperties.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = LANProperties.h; sourceTree = "<group>"; };
+		0C7083BF2F320C38002D17B4 /* LANProperties.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = LANProperties.m; sourceTree = "<group>"; };
+		0C7083C02F320C38002D17B4 /* MACOperation.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = MACOperation.h; sourceTree = "<group>"; };
+		0C7083C12F320C38002D17B4 /* MACOperation.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = MACOperation.m; sourceTree = "<group>"; };
+		0C7083C22F320C38002D17B4 /* MMLANScanner.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = MMLANScanner.h; sourceTree = "<group>"; };
+		0C7083C32F320C38002D17B4 /* MMLANScanner.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = MMLANScanner.m; sourceTree = "<group>"; };
+		0C7083C42F320C38002D17B4 /* NetworkCalculator.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = NetworkCalculator.h; sourceTree = "<group>"; };
+		0C7083C52F320C38002D17B4 /* NetworkCalculator.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = NetworkCalculator.m; sourceTree = "<group>"; };
+		0C7083C62F320C38002D17B4 /* PingOperation.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = PingOperation.h; sourceTree = "<group>"; };
+		0C7083C72F320C38002D17B4 /* PingOperation.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = PingOperation.m; sourceTree = "<group>"; };
+		0C7083C92F320C38002D17B4 /* MMDevice.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = MMDevice.h; sourceTree = "<group>"; };
+		0C7083CA2F320C38002D17B4 /* MMDevice.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = MMDevice.m; sourceTree = "<group>"; };
+		0C7083D62F320CAA002D17B4 /* MMLANScan-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "MMLANScan-Bridging-Header.h"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -34,6 +67,7 @@
 			children = (
 				0C34EA752F31E17900F45582 /* BT&Lan Scanner */,
 				0C34EA742F31E17900F45582 /* Products */,
+				0C7083CC2F320C38002D17B4 /* MMLanScan */,
 			);
 			sourceTree = "<group>";
 		};
@@ -43,6 +77,90 @@
 				0C34EA732F31E17900F45582 /* BT&Lan Scanner.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		0C7083B22F320C38002D17B4 /* Data */ = {
+			isa = PBXGroup;
+			children = (
+				0C7083B12F320C38002D17B4 /* data.plist */,
+			);
+			path = Data;
+			sourceTree = "<group>";
+		};
+		0C7083B62F320C38002D17B4 /* Network Headers */ = {
+			isa = PBXGroup;
+			children = (
+				0C7083B32F320C38002D17B4 /* if_arp.h */,
+				0C7083B42F320C38002D17B4 /* if_ether.h */,
+				0C7083B52F320C38002D17B4 /* route.h */,
+			);
+			path = "Network Headers";
+			sourceTree = "<group>";
+		};
+		0C7083B92F320C38002D17B4 /* MacFinder */ = {
+			isa = PBXGroup;
+			children = (
+				0C7083B62F320C38002D17B4 /* Network Headers */,
+				0C7083B72F320C38002D17B4 /* MacFinder.h */,
+				0C7083B82F320C38002D17B4 /* MacFinder.m */,
+			);
+			path = MacFinder;
+			sourceTree = "<group>";
+		};
+		0C7083BC2F320C38002D17B4 /* SimplePing */ = {
+			isa = PBXGroup;
+			children = (
+				0C7083BA2F320C38002D17B4 /* SimplePing.h */,
+				0C7083BB2F320C38002D17B4 /* SimplePing.m */,
+			);
+			path = SimplePing;
+			sourceTree = "<group>";
+		};
+		0C7083BD2F320C38002D17B4 /* External Libs */ = {
+			isa = PBXGroup;
+			children = (
+				0C7083B92F320C38002D17B4 /* MacFinder */,
+				0C7083BC2F320C38002D17B4 /* SimplePing */,
+			);
+			path = "External Libs";
+			sourceTree = "<group>";
+		};
+		0C7083C82F320C38002D17B4 /* Misc */ = {
+			isa = PBXGroup;
+			children = (
+				0C7083BE2F320C38002D17B4 /* LANProperties.h */,
+				0C7083BF2F320C38002D17B4 /* LANProperties.m */,
+				0C7083C02F320C38002D17B4 /* MACOperation.h */,
+				0C7083C12F320C38002D17B4 /* MACOperation.m */,
+				0C7083C22F320C38002D17B4 /* MMLANScanner.h */,
+				0C7083C32F320C38002D17B4 /* MMLANScanner.m */,
+				0C7083C42F320C38002D17B4 /* NetworkCalculator.h */,
+				0C7083C52F320C38002D17B4 /* NetworkCalculator.m */,
+				0C7083C62F320C38002D17B4 /* PingOperation.h */,
+				0C7083C72F320C38002D17B4 /* PingOperation.m */,
+			);
+			path = Misc;
+			sourceTree = "<group>";
+		};
+		0C7083CB2F320C38002D17B4 /* Objects */ = {
+			isa = PBXGroup;
+			children = (
+				0C7083C92F320C38002D17B4 /* MMDevice.h */,
+				0C7083CA2F320C38002D17B4 /* MMDevice.m */,
+			);
+			path = Objects;
+			sourceTree = "<group>";
+		};
+		0C7083CC2F320C38002D17B4 /* MMLanScan */ = {
+			isa = PBXGroup;
+			children = (
+				0C7083D62F320CAA002D17B4 /* MMLANScan-Bridging-Header.h */,
+				0C7083B22F320C38002D17B4 /* Data */,
+				0C7083BD2F320C38002D17B4 /* External Libs */,
+				0C7083C82F320C38002D17B4 /* Misc */,
+				0C7083CB2F320C38002D17B4 /* Objects */,
+			);
+			path = MMLanScan;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -109,6 +227,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				0C7083CD2F320C38002D17B4 /* data.plist in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -119,6 +238,14 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				0C7083CE2F320C38002D17B4 /* SimplePing.m in Sources */,
+				0C7083CF2F320C38002D17B4 /* MACOperation.m in Sources */,
+				0C7083D02F320C38002D17B4 /* MMDevice.m in Sources */,
+				0C7083D12F320C38002D17B4 /* NetworkCalculator.m in Sources */,
+				0C7083D22F320C38002D17B4 /* PingOperation.m in Sources */,
+				0C7083D32F320C38002D17B4 /* LANProperties.m in Sources */,
+				0C7083D42F320C38002D17B4 /* MacFinder.m in Sources */,
+				0C7083D52F320C38002D17B4 /* MMLANScanner.m in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -256,11 +383,13 @@
 				DEVELOPMENT_TEAM = 75HJK5L45N;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription = "Это необходимо для поиска и отображения найденных BT-устройств";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -272,6 +401,7 @@
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OBJC_BRIDGING_HEADER = "MMLanScan/MMLANScan-Bridging-Header.h";
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
@@ -288,11 +418,13 @@
 				DEVELOPMENT_TEAM = 75HJK5L45N;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription = "Это необходимо для поиска и отображения найденных BT-устройств";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -304,6 +436,7 @@
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OBJC_BRIDGING_HEADER = "MMLanScan/MMLANScan-Bridging-Header.h";
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
